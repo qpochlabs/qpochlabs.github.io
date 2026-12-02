@@ -4,6 +4,7 @@ description: "An intent-aware behaviour planner for narrow, unmarked Indian stre
 image: /assets/blog/reading-the-other-driver/ab_standoff.jpg
 date: 2026-12-02 09:00:00 +0530
 author: Hari Prasad
+category: "Autonomous driving"
 ---
 
 Two cars, a street wide enough for one and a half, parked cars on one side, no lane markings and no right of way. Every driver in India solves this many times a day. It is hard for an autonomous car, because predicting where the other car will *go* is not enough. You need to know what its driver *wants*: will they move over, hold their line, or stop and wave you through? I spent two years on learning-based driving for Indian roads at Minus Zero, and this is the scenario I keep coming back to. This post is about a behaviour planner that reasons about the person in the other car, the simulator I built to test it, and the bug in my own model of human drivers that the test exposed.

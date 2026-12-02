@@ -4,6 +4,7 @@ description: "The narrow-road behaviour planner dropped unchanged into an unsign
 image: /assets/blog/crowded-crossroads/crossroads.jpg
 date: 2026-12-02 12:00:00 +0530
 author: Hari Prasad
+category: "Autonomous driving"
 ---
 
 In the [last post](/blog/reading-the-other-driver/) a behaviour planner squeezed past one oncoming car on a narrow street by reading the driver, not just the car. A planner that works in one scenario has not learned much yet, so I dropped it into an unsignalised Indian crossroads without changing a single line or parameter. This post shows the run, the numbers across 12 random versions of the junction (which are much less flattering than the run), and a view from inside the planner that explains a moment where it predicted the right thing for the wrong reason.

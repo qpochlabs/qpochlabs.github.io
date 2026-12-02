@@ -1,6 +1,7 @@
 ---
 title: "The 95% confidence interval that was right 0% of the time"
 description: "I audited the confidence intervals RL practitioners actually use for off-policy evaluation on a tiny gridworld with exact ground truth. Nominal 95% intervals from bootstrap FQE covered the truth 0% of the time at N=10 episodes, and no standard interval was trustworthy below ~200 episodes on this task."
+category: "Trustworthy evaluation"
 ---
 
 Last week I ran a nominal 95% confidence interval a hundred times against a ground truth I could compute exactly, to the sixth decimal place. It contained the truth in zero of the hundred runs. Not 80%, not 50%. Zero. And it came from bootstrap FQE (fitted Q-evaluation, which learns a value function from logged data, with intervals built by resampling that data), one of the estimators people treat as the sensible default when deciding whether an RL policy is safe to deploy.

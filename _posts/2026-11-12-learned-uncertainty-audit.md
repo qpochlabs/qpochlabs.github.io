@@ -4,6 +4,7 @@ description: "Distributional RL agents' strongest risk claims are refuted 40 to 
 image: /assets/blog/learned-uncertainty-audit/refutation_by_stratum.png
 date: 2026-11-12
 author: Hari Prasad
+category: "Trustworthy evaluation"
 ---
 
 A distributional RL agent does not just tell you how good an action is. It hands you a whole distribution over returns, and people read that distribution: they plot it to interpret the agent, threshold its lower tail to get a risk-sensitive policy, and watch its spread as a safety signal. I wanted to know whether the distribution deserves that. So I checked it the only way that settles the question: restart the simulator from the same state two thousand times, see what the environment actually does, and compare. This is the story of a workshop paper that came out of that check, accepted at the CoRL 2026 Workshop UncertainWM [1].

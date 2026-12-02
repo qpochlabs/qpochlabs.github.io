@@ -7,11 +7,18 @@ header_name: "Blog posts"
 
       <tr>
         <td style="padding:20px;width:75%;vertical-align:middle">
-          {% for post in site.posts %}
+          <p style="margin-top:0;">
+            {% assign groups = site.posts | group_by: "category" %}
+            {% for g in groups %}<a href="#{{ g.name | slugify }}">{{ g.name }}</a> ({{ g.items | size }}){% unless forloop.last %} &nbsp;/&nbsp; {% endunless %}{% endfor %}
+          </p>
+          {% for g in groups %}
+          <h3 id="{{ g.name | slugify }}" style="font-family:'Lato',Verdana,Helvetica,sans-serif;font-weight:700;font-size:20px;margin:28px 0 12px 0;padding-bottom:4px;border-bottom:1px solid #ddd;">{{ g.name }}</h3>
+          {% for post in g.items %}
           <a href="{{ post.url | relative_url }}">
             <papertitle>{{ post.title }} ({{ post.date | date: "%B %Y" }})</papertitle>
           </a> <br> {{ post.excerpt | strip_html | normalize_whitespace | truncate: 240 }}
           {% unless forloop.last %}<br><br>{% endunless %}
+          {% endfor %}
           {% endfor %}
         </td>
       </tr>

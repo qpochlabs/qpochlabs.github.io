@@ -2,8 +2,9 @@
 title: "The overtake: planning for the car you can't see"
 description: "A behaviour planner for overtaking a slow lorry on an undivided two-lane road: it assumes a car is hiding in the blind spot, reads whether the lorry driver will race it, and compares finishing with backing out ten times a second."
 image: /assets/blog/the-overtake/thumb.png
-date: 2026-12-02 18:00:00 +0530
+date: 2026-12-02 14:00:00 +0530
 author: Hari Prasad
+category: "Autonomous driving"
 ---
 
 Overtaking on an undivided two-lane road is one of the hardest decisions an Indian driver makes. There is a slow lorry ahead, oncoming traffic at 50 km/h, and the lorry itself hides most of the oncoming lane. The lorry driver might ease off and wave you past, hold speed, or speed up the moment you pull out. In the previous two posts ([narrow road](/blog/reading-the-other-driver/), [crossroads](/blog/crowded-crossroads/)) the planner had to read other drivers in slow, close-quarters negotiations. Overtaking is the fast version of the same problem, and the price of a wrong read is a head-on collision. This post describes a behaviour planner for it and what 180 simulated runs say about each of its parts.
