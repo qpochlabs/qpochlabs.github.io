@@ -2,7 +2,7 @@
 title: "Reading the driver, not the car"
 description: "An intent-aware behaviour planner for narrow, unmarked Indian streets: 0 contacts in 400 simulated drivers against 10 for a motion-only planner, and why my first model of human drivers read bold drivers as cautious."
 image: /assets/blog/reading-the-other-driver/ab_standoff.jpg
-date: 2026-12-02
+date: 2026-12-02 09:00:00 +0530
 author: Hari Prasad
 ---
 

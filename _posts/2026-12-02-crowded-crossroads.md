@@ -2,7 +2,7 @@
 title: "A crowded Indian crossroads, zero-shot"
 description: "The narrow-road behaviour planner dropped unchanged into an unsignalised junction full of people: 12 of 12 clean runs when cars give way, 5 of 12 with contact when one won't, the same as a motion-only planner. What failed, and what the planner was thinking."
 image: /assets/blog/crowded-crossroads/crossroads.jpg
-date: 2026-12-02
+date: 2026-12-02 12:00:00 +0530
 author: Hari Prasad
 ---
 
